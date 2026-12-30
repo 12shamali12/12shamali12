@@ -2,6 +2,8 @@
 
 **Software Engineer & IT Lead** in Amman, Jordan. Open to remote work and relocation.
 
+**Portfolio: [12shamali12.github.io](https://12shamali12.github.io)** (in Arabic: [12shamali12.github.io/?lang=ar](https://12shamali12.github.io/?lang=ar))
+
 I turn the way a business really works into software it runs on. Right now I'm the only developer at a
 factory of about 160 people, where I designed, built and deployed the ERP they use every day.
 
@@ -15,7 +17,7 @@ Most of my work is in private repositories, so here is what's in them.
 | **Flenk** | One console to watch, message and approve every Claude Code session on a machine, from the desktop or the phone | Node.js with zero dependencies, Tauri, PWA |
 | **Flip Gravity** | A 2.5D platform fighter where the arena fights the players too | Godot |
 | **EVIDEX** | A detective game in Arabic and English: work the evidence, then name the killer | Next.js, NestJS |
-| **Qahwa** | My portfolio, as a 3D Arabic coffee house you can walk through | three.js |
+| **[This portfolio](https://12shamali12.github.io)** | A server tower standing in Petra, one long film you scroll through, in Arabic and English | JavaScript without a framework, WebGL, Blender |
 
 ### Already built
 
